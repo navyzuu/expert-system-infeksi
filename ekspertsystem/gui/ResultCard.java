@@ -59,7 +59,7 @@ public class ResultCard extends JPanel {
         confidenceBar.setBorderPainted(false);
         confidenceBar.setStringPainted(false);
         // Use BasicProgressBarUI to avoid Windows XPStyle rendering crash
-        confidenceBar.setUI(new javax.swing.plaf.ba sic.BasicProgressBarUI() {
+        confidenceBar.setUI(new javax.swing.plaf.basic.BasicProgressBarUI() {
             @Override protected Color getSelectionBackground() { return Theme.TEXT_SECONDARY; }
             @Override protected Color getSelectionForeground() { return Theme.BG_DARK; }
         });
